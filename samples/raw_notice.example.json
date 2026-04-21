@@ -1,0 +1,11 @@
+{
+  "source_name": "demo",
+  "source_notice_id": "123",
+  "security_code": "600000",
+  "security_name": "浦发银行",
+  "title": "关于回购事项的公告",
+  "published_at": "2026-04-21T09:30:00",
+  "detail_url": "https://example.com/notices/123",
+  "attachment_url": null,
+  "payload": {}
+}

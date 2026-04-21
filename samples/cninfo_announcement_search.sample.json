@@ -1,0 +1,13 @@
+{
+  "announcements": [
+    {
+      "announcementId": "A202604210001",
+      "secCode": "600000",
+      "secName": "浦发银行",
+      "announcementTitle": "关于回购事项的公告",
+      "announcementTime": 1776763800000,
+      "detailUrl": "https://example.com/notices/A202604210001",
+      "adjunctUrl": "https://example.com/files/A202604210001.pdf"
+    }
+  ]
+}
